@@ -1,0 +1,25 @@
+{
+  "name": "@toolvy/ws-reconnect",
+  "type": "module",
+  "version": "1.1.0",
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.6.2",
+    "@types/ws": "^8.18.2"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "events": "^3.3.0",
+    "ws": "^8.23.3"
+  }
+}
